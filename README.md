@@ -20,6 +20,10 @@ Si cambian los bytes, valida período, esquema, códigos únicos, categorías, c
 
 Si no hay cambios, no genera otra versión ni modifica la fecha de corte. Si hay una edición válida, Actions registra la actualización en Git, valida el feed y despliega Pages en el mismo workflow; no depende de que el commit del bot dispare otro workflow. Las apps nativas comprueban `current.json` al abrir y descargan la nueva versión con verificación SHA-256 y caché local. La fecha de generación no modifica el período de los precios ni el corte del padrón.
 
+### Listas FARMAMINSA
+
+Se actualizan a mano, porque cada botica cambia el formato de su PDF. Se descargan del [índice oficial](https://www.digemid.minsa.gob.pe/webDigemid/acceso-y-uso/farmacias-institucionales/), se revisan, se fijan en `etl/farmaminsa_listas.json` (periodo, filas y SHA-256) y se aplican con `PYTHONPATH=etl python etl/farmaminsa.py CARPETA`. Última revisión, 15/12/2026: San Miguel de diciembre; Organismo Central, Surco 2, UNMSM y Lince de noviembre; Surco 1 sigue publicando la de octubre. Surco 2 publica tres decimales y aquí se redondean al céntimo. De Lince se excluyen 18 filas partidas o con el código mal escrito.
+
 Pruebas locales: `pip install -r etl/requirements.txt` y `PYTHONPATH=etl pytest -q etl/tests`. Adquisición: `python etl/refresh.py`; empaquetado: `node scripts/build.mjs`.
 
 No se incluyen recetas, imágenes ni datos de pacientes. No hay API de escritura ni servidor de aplicación.

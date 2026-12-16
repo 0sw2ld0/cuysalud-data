@@ -100,6 +100,11 @@ def _institutional_basis(row):
     for token,unit in [('tablet','tableta'),('ovulo','óvulo'),('par','par')]:
         if re.search(rf'(?:^| - ){token}(?: -|$)',description) and presentation in ('',token,'- par -'):
             return basis('resolved','por '+unit,declared,'institutional-'+token,'Columna de precio unitario y unidad explícita de la fila original; sin enlace supuesto al catálogo DIGEMID.')
+    # Lince (noviembre 2026) sólo nombra la unidad en la columna PRESENTACION, sin repetirla en la descripción.
+    column = {'tablet': 'tableta', 'ovulo': 'óvulo'}.get(presentation)
+    if column and ' - ' not in description and not re.search(r'\bx\s*\d+', description):
+        return basis('resolved','por '+column,declared,'institutional-presentation-column',
+                     'Columna de precio unitario y unidad explícita en la columna de presentación de la fila original.')
     return basis('unresolved',None,declared,'institutional-unresolved','El PDF publica un precio unitario, pero esta fila no precisa de forma inequívoca si la unidad es frasco, ampolla, tubo u otro envase. Consultar la fila original.')
 
 

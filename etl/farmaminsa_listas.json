@@ -1,0 +1,7 @@
+[
+ {"id": "farmaminsa-digemid", "pharmacy": "FARMAMINSA DIGEMID", "file": "SanMiguel-12.pdf", "period": "2026-12", "month": "DICIEMBRE", "cutoff": "2026-12-01", "rows": 210, "sha256": "7bc396504a1e6cc7f331a7c28d2df341625769d07e5e8a847166a38cde882d8c"},
+ {"id": "farmaminsa-central", "pharmacy": "FARMAMINSA del Organismo Central del MINSA", "file": "JesusMaria-11.pdf", "period": "2026-11", "month": "NOVIEMBRE", "cutoff": "2026-11-02", "rows": 229, "sha256": "8a8fb6a755c8e1b07a4ea9025bef08156780d41a761deb5241a03131958ba286"},
+ {"id": "farmaminsa-surco2", "pharmacy": "FARMAMINSA Surco 2", "file": "Surco2-11.pdf", "period": "2026-11", "month": "NOVIEMBRE", "cutoff": null, "rows": 225, "sha256": "726a74836020baaa0524165e8735d81e7e6cfd318d446645d569f5b4f63d06d1"},
+ {"id": "farmaminsa-unmsm", "pharmacy": "FARMAMINSA UNMSM", "file": "Universitaria-11.pdf", "period": "2026-11", "month": "NOVIEMBRE", "cutoff": null, "rows": 193, "sha256": "9475cffc5ec305dece0879939ebab4f2fd4c6c3f2d3a455b927c1a7a2ac4dfbe"},
+ {"id": "farmaminsa-lince", "pharmacy": "FARMAMINSA Lince", "file": "Lince-11.pdf", "period": "2026-11", "month": "NOVIEMBRE", "cutoff": null, "rows": 207, "sha256": "c3f116aa7cd56af5358e7762f8a42382c4d1150d0b6e74b69c9d403747d49476"}
+]
